@@ -1,6 +1,6 @@
 ---
 name: reference-short-teardown
-description: Breaks a reference short (TikTok, Reels, Shorts) down into measured style numbers (pace, captions, camera, beat structure, audio) and a list of what may be borrowed from its format.
+description: Analyzes short video references to extract measurable storytelling, pacing, camera movement, visual composition, character design, 3D animation style, lighting, captions, and audio patterns for creating original NUSANTARA_3D_ENGINE productions without copying copyrighted content.
 ---
 
 # Reference video teardown
