@@ -1,6 +1,6 @@
 ---
 name: higgsfield-blender-render
-description: Renders a Blender animation (bpy, Cycles) on a rented Higgsfield GPU through to a finished video, with a frame scan, captions, encoding, colour and audio checks, upload, and strict credit rules.
+description: A modular 3D rendering pipeline for the NUSANTARA_3D_ENGINE, supporting Blender scenes, reusable village assets, consistent character models and outfits, cinematic lighting, camera rendering, frame validation, audio checks, video encoding, and automated quality control.
 ---
 
 # Rendering Blender on a rented Higgsfield GPU
